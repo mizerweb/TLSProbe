@@ -16,3 +16,10 @@
   -read <DURATION>      Ожидание ответа после отправки ClientHello [по умолчанию: 3s]
   -hex                  Показывать первые байты ответа
 ```
+## 🏗️ Сборка из исходников
+```bash
+cd tlsprobe
+go version
+go build -o tlsprobe.exe .
+```
+---
